@@ -1,0 +1,304 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #292329;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #f2b5c8;
+}
+
+.logo h1 {
+    color: #d94f83;
+    margin: 0;
+    font-size: 32px;
+}
+
+.logo p {
+    margin: 5px 0;
+    color: #555;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292329;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d94f83;
+}
+
+.portada {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #f8dce7;
+}
+
+.portada h2 {
+    color: #b83268;
+    font-size: 38px;
+}
+
+.portada p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto 30px;
+    line-height: 1.6;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #d94f83;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #a92f61;
+}
+
+.categorias,
+.destacados {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.categorias h2,
+.destacados h2 {
+    color: #b83268;
+    font-size: 28px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #f2b5c8;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.tarjeta h3 {
+    color: #d94f83;
+}
+
+.tarjeta p {
+    line-height: 1.5;
+}
+
+.destacados {
+    background-color: white;
+}
+
+footer {
+    background-color: #292329;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* CATÁLOGO */
+
+.titulo-catalogo {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #f8dce7;
+}
+
+.titulo-catalogo h2 {
+    color: #b83268;
+    font-size: 35px;
+}
+
+.categoria-productos {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.categoria-productos h2 {
+    color: #b83268;
+    margin-bottom: 25px;
+}
+
+.producto {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #f2b5c8;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    color: #d94f83;
+}
+
+.producto p {
+    font-size: 14px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #b83268;
+}
+
+.producto button {
+    background-color: #d94f83;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background-color: #a92f61;
+}
+
+/* REGISTRO E INICIO DE SESIÓN */
+
+.formulario {
+    background-color: white;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #f2b5c8;
+    box-shadow: 0 3px 15px #00000015;
+}
+
+.formulario h2 {
+    text-align: center;
+    color: #b83268;
+}
+
+.formulario p {
+    text-align: center;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label {
+    font-weight: bold;
+}
+
+.formulario input {
+    padding: 12px;
+    border: 1px solid #e5a5ba;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.formulario button {
+    background-color: #d94f83;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #a92f61;
+}
+
+.formulario a {
+    color: #d94f83;
+    text-align: center;
+}
+
+/* CARRITO Y ADMINISTRACIÓN */
+
+.carrito,
+.administracion {
+    background-color: white;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #f2b5c8;
+    text-align: center;
+}
+
+.carrito h2,
+.administracion h2 {
+    color: #b83268;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th {
+    background-color: #d94f83;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #f2b5c8;
+}
+
+.total {
+    color: #b83268;
+    text-align: right;
+}
+
+.carrito button {
+    background-color: #d94f83;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.carrito button:hover {
+    background-color: #a92f61;
+}
+
+.carrito a {
+    color: #d94f83;
+    text-decoration: none;
+}
